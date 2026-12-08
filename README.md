@@ -57,6 +57,18 @@ python scripts\publish.py
 --no-push                ไม่ commit/push
 ```
 
+## ขั้นตอน publish APK เวอร์ชันใหม่ (เช่น v10)
+
+1. เปิด `C:\Users\purity\AndroidStudioProjects\test2` ใน Android Studio
+2. `Build` → `Generate Signed App Bundle / APK` → `APK` → keystore `D:\andorind\key\my_key.jks`
+   (ต้อง keystore เดิมเท่านั้น ไม่งั้นติดตั้งทับเครื่องเดิมไม่ได้)
+3. ให้ไฟล์ signed ออกมาที่ `app\build\outputs\apk\release\app-release.apk`
+   (ถ้าออกที่อื่น ใช้ `--apk "path\app-release.apk"`)
+4. รัน `python scripts\publish.py` — อ่าน versionCode, bump assetVersion (ถ้าไฟล์เปลี่ยน),
+   commit, push → Vercel deploy อัตโนมัติ
+
+> สคริปต์จะเตือนถ้า versionCode ต่ำกว่าที่เคย publish (กันเผลอส่ง APK เก่า)
+
 ## ตั้งค่า Vercel (ครั้งเดียว)
 
 1. สร้าง GitHub repo ส่วนตัว (บัญชีส่วนตัว ไม่ใช่ organization)

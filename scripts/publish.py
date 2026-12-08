@@ -242,6 +242,19 @@ def main() -> int:
         log("   ใช้ --version-code <เลข> ระบุเอง")
         return 1
 
+    # กันเผลอ publish APK เก่า (เช่น build signed ใหม่แล้วไฟล์ไปอยู่ path อื่น)
+    published_code = 0
+    try:
+        published_code = int(read_json(VERSION_OUT_PATH).get("latestVersionCode", 0) or 0)
+    except (TypeError, ValueError):
+        published_code = 0
+    apk_explicit = any(arg == "--apk" or arg.startswith("--apk=") for arg in sys.argv[1:])
+    if published_code and version_code < published_code and not apk_explicit:
+        log(
+            f"⚠️  APK นี้ versionCode {version_code} ต่ำกว่าที่เคย publish "
+            f"({published_code}) — ถ้าเพิ่ง build เวอร์ชันใหม่ ให้ตรวจ path หรือใช้ --apk"
+        )
+
     # 2) patch + assetVersion
     if not os.path.isdir(files_dir):
         log(f"❌ ไม่พบโฟลเดอร์ patch: {files_dir}")
