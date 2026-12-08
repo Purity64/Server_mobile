@@ -1,0 +1,5 @@
+{
+    "message": "ไฟล์ตัวอย่างจาก update server",
+    "note": "เพิ่ม/แก้ไฟล์ใน patch/files แล้ว assetVersion จะเพิ่มให้อัตโนมัติ",
+    "sampleValue": 2
+}

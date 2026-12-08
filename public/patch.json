@@ -1,0 +1,18 @@
+{
+    "assetVersion": 6,
+    "generatedAt": "2026-12-08T06:41:07+00:00",
+    "files": [
+        {
+            "fileName": "config.json",
+            "url": "/patch/files/config.json",
+            "size": 261,
+            "sha256": "3ee87044127ae8f6fb1f3dd7422e4384927116307019277c5d00c892744165d8"
+        },
+        {
+            "fileName": "notes.txt",
+            "url": "/patch/files/notes.txt",
+            "size": 286,
+            "sha256": "0dda2ade617ff70a0208a40e481e983eef6d4e0a944fbc4f3d911ba459cf8baf"
+        }
+    ]
+}
