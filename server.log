@@ -1,0 +1,76 @@
+==================================================
+🚀 Localhost Update Server กำลังทำงานที่พอร์ต 8000
+📄 version.json จะตอบตาม Host ที่แอปเรียกเข้ามา (Version Code: 8)
+--------------------------------------------------
+🔎 Source APK ที่จะ sync:
+   ✅ C:\Users\purity\AndroidStudioProjects\test2\app\build\outputs\apk\release\app-release.apk
+📦 พบไฟล์ติดตั้ง: app-release.apk (0.84 MB)
+--------------------------------------------------
+🔗 APK update:
+   Emulator (AVD): http://10.0.2.2:8000/version.json
+   มือถือในวงแลนเดียวกัน: http://10.160.134.57:8000/version.json
+   มือถือในวงแลนเดียวกัน: http://192.168.56.1:8000/version.json
+--------------------------------------------------
+🧩 Patch (CheckUpdateFile): 2 ไฟล์, assetVersion = 5
+   Emulator (AVD): http://10.0.2.2:8000/patch.json
+   มือถือในวงแลนเดียวกัน: http://10.160.134.57:8000/patch.json
+   assetVersion เพิ่มอัตโนมัติเมื่อไฟล์ใน patch/files เปลี่ยน
+   ไฟล์จริงอยู่ที่: patch\files
+==================================================
+🛰️  [Discovery] เปิด UDP 8001 ให้แอปค้นหาเซิร์ฟเวอร์อัตโนมัติ
+กด Ctrl + C เพื่อปิดเซิร์ฟเวอร์
+
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Discovery] ตอบ 192.168.56.1:51013 -> ใช้พอร์ต 8000
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Discovery] ตอบ 127.0.0.1:57098 -> ใช้พอร์ต 8000
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Discovery] ตอบ 127.0.0.1:65073 -> ใช้พอร์ต 8000
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Discovery] ตอบ 127.0.0.1:51276 -> ใช้พอร์ต 8000
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Discovery] ตอบ 127.0.0.1:64556 -> ใช้พอร์ต 8000
+[Android Request] 127.0.0.1 -> GET /version.json HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> GET /health HTTP/1.1
+[Android Request] 127.0.0.1 -> 404
+[Android Request] 127.0.0.1 -> GET /v1/models HTTP/1.1
