@@ -1,0 +1,2 @@
+# ห้าม git แปลง line endings — ให้ไฟล์ที่ Vercel เสิร์ฟตรงกับ sha256/size ใน patch.json
+* -text
