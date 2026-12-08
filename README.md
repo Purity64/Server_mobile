@@ -3,6 +3,18 @@
 Static update server สำหรับแอป `com.example.test2` — ใช้แทน/เสริม LAN server
 ทำให้มือถืออัปเดตได้ทุกที่ผ่าน HTTPS โดยไม่ต้องรู้ IP ของ PC
 
+## Deployment จริง
+
+| รายการ | ค่า |
+|---|---|
+| Production URL | https://test2updatesite.vercel.app |
+| GitHub repo | https://github.com/Purity64/Server_mobile |
+| Vercel project | `puritys-projects-4b21fcb2/test2_update_site` |
+| Auto-deploy | push ขึ้น `main` → Vercel deploy อัตโนมัติ |
+
+ไฟล์ `.gitattributes` (`* -text`) ถูกใส่ไว้เพื่อไม่ให้ git แปลง line endings
+ทำให้ขนาด/sha256 ของไฟล์ที่ Vercel เสิร์ฟตรงกับที่ระบุใน `patch.json` เป๊ะ
+
 ## โครงสร้าง
 
 ```text
